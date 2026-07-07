@@ -1,0 +1,54 @@
+[
+  {
+    "id": "1",
+    "name": "بطاطا حلزونية",
+    "description": "بطاطا مقطعة بشكل حلزوني ومقلية بعناية مع التوابل المفضلة",
+    "price": 1.0,
+    "image": "/images/media__1783364870583.jpg",
+    "category": "سناكس",
+    "options": ["عادي", "سبايسي"],
+    "isNew": true,
+    "isBestSeller": true,
+    "isHidden": false,
+    "order": 1
+  },
+  {
+    "id": "2",
+    "name": "فشار (بوب كورن)",
+    "description": "فشار مقرمش وطازج في كوبنا الأصفر المميز",
+    "price": 0.5,
+    "image": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=popcorn+in+yellow+cup+with+white+label+professional+photography+white+background&image_size=square_hd",
+    "category": "سناكس",
+    "options": ["عادي", "كراميل"],
+    "isNew": false,
+    "isBestSeller": true,
+    "isHidden": false,
+    "order": 2
+  },
+  {
+    "id": "3",
+    "name": "ذرة (كوب)",
+    "description": "ذرة طازجة ومنكهة في كوبنا الأخضر الخاص",
+    "price": 0.8,
+    "image": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=boiled+corn+in+green+cup+with+white+label+professional+photography+white+background&image_size=square_hd",
+    "category": "ذرة",
+    "options": ["بالزبدة", "سبايسي"],
+    "isNew": false,
+    "isBestSeller": false,
+    "isHidden": false,
+    "order": 3
+  },
+  {
+    "id": "4",
+    "name": "آيس كريم سوفت",
+    "description": "آيس كريم بارد ومنعش بنكهة الفانيلا والفراولة اللذيذة",
+    "price": 1.2,
+    "image": "/images/media__1783364870585.jpg",
+    "category": "آيس كريم",
+    "options": ["كوب"],
+    "isNew": true,
+    "isBestSeller": false,
+    "isHidden": false,
+    "order": 4
+  }
+]
